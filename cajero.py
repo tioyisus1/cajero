@@ -32,15 +32,15 @@ class Cajero:
         while True:
             print("\n ====== CAJERO AUTOMATICO ======\n1. Consultar saldo\n2.Depositar\n3.Retirar\n4.Salir")
 
-            opcion = int(input("Indique el numero de su opcion"))
+            opcion = input("Indique el numero de su opcion")
 
-            if opcion == 1:
+            if opcion == "1":
                 self.consultar_saldo()
-            elif opcion == 2:
+            elif opcion == "2":
                 self.depositar()
-            elif opcion == 3:
+            elif opcion == "3":
                 self.retirar()
-            elif opcion == 4:
+            elif opcion == "4":
                 print("Gracias por usar el cajero")
                 break
             else:
