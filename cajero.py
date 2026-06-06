@@ -1,4 +1,4 @@
-class Cajero:
+class Care_perro:
     def __init__(self, titular, saldo_inicial):
         self.titular = titular
         self.saldo = saldo_inicial
@@ -46,6 +46,6 @@ class Cajero:
             else:
                 print("Opcion invalida")
 
-cliente = Cajero("David", 5000000)
+cliente = Care_perro("David", 5000000)
 
 cliente.menu()
