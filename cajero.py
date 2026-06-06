@@ -4,14 +4,14 @@ class Cajero:
         self.saldo = saldo_inicial
 
     def consultar_saldo(self):
-        return f"Saldo disponible: {self.saldo:,.0f} pesos"
+        return print(f"Saldo disponible: {self.saldo:,.0f} pesos")
     
     def depositar(self):
         monto = float(input("Ingrese el monto a depositar: "))
 
         if monto>0:
             self.saldo+=monto
-            print("Deposito realizado correctamente.")
+            print(f"Deposito realizado correctamente. su nuevo saldo es ${self.saldo:,.0f}")
         else:
             print("Monto invalido")
 
@@ -26,13 +26,13 @@ class Cajero:
         
         else:
             self.saldo-=monto
-            print(f"Retiro de ${monto}, se ha realizado correctamente")
+            print(f"El retiro de ${monto:,.0f}, se ha realizado correctamente")
     
     def menu(self):
         while True:
             print("\n ====== CAJERO AUTOMATICO ======\n1. Consultar saldo\n2.Depositar\n3.Retirar\n4.Salir")
 
-            opcion = input("Indique el numero de su opcion")
+            opcion = input("Indique el numero de su opcion: ")
 
             if opcion == "1":
                 self.consultar_saldo()
